@@ -870,3 +870,8 @@ html:root header.brand{background-color:#B70D51!important;color:#FFF8E6!importan
 html:root header.brand{background-size:min(214px,54vw) auto,100% auto!important;background-position:14px 148px,center 114px!important}
 html.tight:root header.brand{background-position:14px 48px,center 14px!important}
 html:root #view .card.hero .big,html:root #view .card.hero .big.over{background:transparent!important}
+
+/* Future bills notice: informational only. */
+.future-bill-warning { text-align:left; margin:12px 0; padding:12px 14px; border:2px solid #956000; border-radius:10px; background:#fff6df; color:#3a2b0a; font-size:14px; line-height:1.45; }
+.future-bill-warning strong { display:block; font-size:15px; }
+.future-bill-warning p { margin:6px 0 0; }
